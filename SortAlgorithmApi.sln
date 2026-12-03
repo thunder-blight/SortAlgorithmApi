@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SortAlgorithm.Client", "SortAlgorithm.Client\SortAlgorithm.Client.csproj", "{5C3C609B-F972-4544-B603-C8CBC8B9760F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SortAlgorithm.Core", "SortAlgorithm.Core\SortAlgorithm.Core.csproj", "{02F05309-A5B1-4A93-B2E1-4B82C897187F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SortAlgorithm.Api", "SortAlgorithm.Api\SortAlgorithm.Api.csproj", "{767ED594-5010-44E1-9E2C-D323528B01B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C3C609B-F972-4544-B603-C8CBC8B9760F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C3C609B-F972-4544-B603-C8CBC8B9760F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C3C609B-F972-4544-B603-C8CBC8B9760F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C3C609B-F972-4544-B603-C8CBC8B9760F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02F05309-A5B1-4A93-B2E1-4B82C897187F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02F05309-A5B1-4A93-B2E1-4B82C897187F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02F05309-A5B1-4A93-B2E1-4B82C897187F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02F05309-A5B1-4A93-B2E1-4B82C897187F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{767ED594-5010-44E1-9E2C-D323528B01B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{767ED594-5010-44E1-9E2C-D323528B01B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{767ED594-5010-44E1-9E2C-D323528B01B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{767ED594-5010-44E1-9E2C-D323528B01B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

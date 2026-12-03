@@ -1,0 +1,32 @@
+@SortAlgorithm.Api_HostAddress = http://localhost:5296
+
+### List the available algorithms
+GET {{SortAlgorithm.Api_HostAddress}}/api/sort/algorithms
+Accept: application/json
+
+### Sort with bubble sort (should work)
+POST {{SortAlgorithm.Api_HostAddress}}/api/sort
+Content-Type: application/json
+
+{
+  "numbers": [5, 3, 8, 1, 2],
+  "algorithm": "Bubble"
+}
+
+### Sort with merge sort (not implemented yet, expect 501)
+POST {{SortAlgorithm.Api_HostAddress}}/api/sort
+Content-Type: application/json
+
+{
+  "numbers": [5, 3, 8, 1, 2],
+  "algorithm": "Merge"
+}
+
+### Empty array (expect 400)
+POST {{SortAlgorithm.Api_HostAddress}}/api/sort
+Content-Type: application/json
+
+{
+  "numbers": [],
+  "algorithm": "Bubble"
+}
