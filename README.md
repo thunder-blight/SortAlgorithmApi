@@ -108,6 +108,19 @@ Response:
 
 The elapsed time varies from run to run. An empty `numbers` array returns `400 Bad Request`.
 
+## API collection (Bruno)
+
+The `bruno/` folder holds a [Bruno](https://www.usebruno.com) collection for testing the API. Swagger is still available at `/swagger`. The Bruno collection adds saved requests that you can run all at once.
+
+To use it:
+
+1. Start the API with `dotnet run --project SortAlgorithm.Api`.
+2. In Bruno, open the `bruno` folder as a collection.
+3. Select the `local` environment. It sets `baseUrl` to `http://localhost:5296`.
+4. Open the collection runner and run the collection.
+
+The collection has three requests: list the algorithms, sort an array with bubble sort, and send an empty array (which should return `400`).
+
 ## Adding a new algorithm
 
 1. Add a value to `SortingAlgorithmType` in `SortAlgorithm.Core/Common`.
