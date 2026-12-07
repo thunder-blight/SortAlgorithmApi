@@ -1,0 +1,19 @@
+info:
+  name: 02-sort-bubble
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/sort"
+  body:
+    type: json
+    data: '{"numbers": [5, 3, 8, 1, 2], "algorithm": "Bubble"}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
