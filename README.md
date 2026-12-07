@@ -17,6 +17,7 @@ I built this to practise the algorithms from my university algorithms course and
 - C# and .NET 8
 - ASP.NET Core Web API (controllers)
 - Swashbuckle (Swagger UI)
+- Bruno (API request collection)
 
 ## Project structure
 
@@ -35,6 +36,7 @@ SortAlgorithmApi/
 ├── SortAlgorithm.Client/            # Console client
 │   ├── Infrastructure/              # SortApiClient (HTTP calls)
 │   └── PresentationLayer/Menus/     # SortMenu
+├── bruno/                           # Bruno API collection
 └── SortAlgorithmApi.sln
 ```
 
