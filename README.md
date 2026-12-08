@@ -11,12 +11,15 @@ I built this to practise the algorithms from my university algorithms course and
 - An interactive console client that talks to the API
 - Each run reports the sorted array, iteration count and time in microseconds
 - Adding a new algorithm takes one new class. The factory finds it automatically
+- Unit tests that run every algorithm against the same set of arrays
+- A Bruno collection for testing the API
 
 ## Tech stack
 
 - C# and .NET 8
 - ASP.NET Core Web API (controllers)
 - Swashbuckle (Swagger UI)
+- xUnit (tests)
 - Bruno (API request collection)
 
 ## Project structure
@@ -36,6 +39,7 @@ SortAlgorithmApi/
 ├── SortAlgorithm.Client/            # Console client
 │   ├── Infrastructure/              # SortApiClient (HTTP calls)
 │   └── PresentationLayer/Menus/     # SortMenu
+├── SortAlgorithm.Tests/             # xUnit tests
 ├── bruno/                           # Bruno API collection
 └── SortAlgorithmApi.sln
 ```
@@ -103,12 +107,29 @@ Response:
 {
   "algorithm": "Bubble",
   "sortedArray": [1, 2, 3, 5, 8],
-  "iterations": 6,
+  "iterations": 7,
   "elapsedMicroseconds": 4.2
 }
 ```
 
 The elapsed time varies from run to run. An empty `numbers` array returns `400 Bad Request`.
+
+## Tests
+
+The tests live in `SortAlgorithm.Tests` and use xUnit. Run them from the repo root:
+
+```bash
+dotnet test
+```
+
+They check that:
+
+- Every algorithm sorts correctly on the same set of arrays (empty, single element, already sorted, reversed, duplicates, negatives and extreme values)
+- The original input array is never modified
+- Every value in `SortingAlgorithmType` has a matching implementation
+- Each algorithm reports the expected iteration count on known inputs
+
+The correctness tests loop over every enum value, so a new algorithm is covered as soon as it exists.
 
 ## API collection (Bruno)
 
@@ -128,10 +149,10 @@ The collection has three requests: list the algorithms, sort an array with bubbl
 1. Add a value to `SortingAlgorithmType` in `SortAlgorithm.Core/Common`.
 2. Add a class in `SortAlgorithm.Core/Algorithms/Implementations` that extends `SortingAlgorithm`, sets `Type` and overrides `Sort`.
 3. Add its display name to the `GetDisplayName` switch in `SortMenu`.
+4. Optionally add expected iteration counts to `IterationCountTests`.
 
 No factory changes are needed.
 
 ## Roadmap
 
-- xUnit tests that run every algorithm against the same set of arrays
 - Serve display names from the API so the client menu needs no per-algorithm edits
