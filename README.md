@@ -1,5 +1,7 @@
 # SortAlgorithmApi
 
+![CI](https://github.com/thunder-blight/SortAlgorithmApi/actions/workflows/ci.yml/badge.svg)
+
 A C# Web API and console client for running sorting algorithms and comparing them. Send in an unsorted array, pick an algorithm, and get back the sorted array, an iteration count and how long the sort took.
 
 I built this to practise the algorithms from my university algorithms course and to get more comfortable with layered .NET projects.
