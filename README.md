@@ -1,4 +1,5 @@
 # SortAlgorithmApi
+![CI](https://github.com/thunder-blight/SortAlgorithmApi/actions/workflows/ci.yml/badge.svg)
 
 ![CI](https://github.com/thunder-blight/SortAlgorithmApi/actions/workflows/ci.yml/badge.svg)
 
